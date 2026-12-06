@@ -22,8 +22,8 @@ gunzip file.bed.gz
 #intersect with promoter coor
 bedtools intersect -a SREBF2_promoters.bed -b SREBF2_ChIP-Seq.bed -wa -u > SREBF2_bound_genes.bed
 
-#SREBF1 - A549 line
-#SREBF2 - Hela S3
+#SREBF1 - A549 line, file: ENCFF486BXB
+#SREBF2 - Hela S3,   file: ENCFF716VWY
 
 #genes bound to SREBF1 and 2 both
 bedtools intersect -a SREBF1-2_all_promoters.bed -b SREBF1_ChIP-Seq.bed -u | bedtools intersect -a - -b SREBF2_ChIP-Seq.bed -u > SREBF1-2_all_bound_genes.bed
