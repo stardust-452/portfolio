@@ -10,11 +10,16 @@ grep -F -f SREBF2_genes.txt genes.gtf > SREBF2_genes_coor.gtf
 #get their promoters (-2000 to +500)
 awk 'BEGIN{OFS="\t"}
 $3=="gene"{
+ gene_name=$0
+ sub(/.*gene_name "/,"",gene_name)
+ sub(/".*/,"",gene_name)
+
  if($7=="+")
-  print $1,$4-2001,$4+500,$10,".",$7;
+  print $1,$4-2001,$4+500,gene_name,".",$7;
  else
-  print $1,$5-500,$5+2000,$10,".",$7;
+  print $1,$5-501,$5+2000,gene_name,".",$7;
 }' SREBF2_genes_coor.gtf > SREBF2_promoters.bed
+
 
 #get ChIP-Seq IDR data as BED from ENCODE
 gunzip file.bed.gz 
