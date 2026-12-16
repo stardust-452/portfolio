@@ -8,9 +8,10 @@
 
 ### Research question: Is it possible to obtain spatial information for single-cell RNA-Seq data using a deep-learning based model trained on a spatial transcriptomics dataset?
 - Preprocessed different single-cell RNA seq and spatial Transcriptomics datasets from Drosophila and Mice.
-- Used the tools - LUNA and iSORT for model training on spatial data, followed by spatial reconstruction of single-cell RNA-Seq data.
+- Used the tools - LUNA, COME and iSORT for model training on spatial data, followed by spatial reconstruction of single-cell RNA-Seq data from mouse brain and Drosophila.
 - Used celltypist tool to annotate a single-cell RNA-Seq dataset using the spatial data as a reference.
 
+The detailed scripts for this project can be found on my `benchmarking-spatial-tools-nupur` repository hosted on ENS-Lyon's Gitlab here: https://gitbio.ens-lyon.fr/igfl/ghavi-helm/benchmarking-spatial-tools-nupur 
 ### References:
 - [iSORT](https://github.com/xiaojierzi/iSORT) - Transfer Learning based spatial reconstruction tool
 - [LUNA](https://github.com/mlbio-epfl/luna) - Generative AI based spatial reconstruction tool
