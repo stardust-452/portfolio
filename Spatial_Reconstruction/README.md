@@ -2,9 +2,9 @@
 
 [![iSORT](https://img.shields.io/badge/iSORT-Spatial%20Reconstruction-4C78A8.svg)]()
 [![LUNA](https://img.shields.io/badge/LUNA-Spatial%20Reconstruction-9B59B6.svg)]()
-[![COME](https://img.shields.io/badge/COME-Spatial%20Reconstruction-9B50B6.svg)]()
+[![COME](https://img.shields.io/badge/COME-Spatial%20Reconstruction-6A50B6.svg)]()
 [![CellTypist](https://img.shields.io/badge/CellTypist-Cell%20Annotation-2E8B57.svg)]()
-[![scDesign3](https://img.shields.io/badge/scDesign3-Data%20Simulation-2F8B57.svg)]()
+[![scDesign3](https://img.shields.io/badge/scDesign3-Data%20Simulation-9A8B57.svg)]()
 
 ### Research question: Is it possible to obtain spatial information for single-cell RNA-Seq data using a deep-learning based model trained on a spatial transcriptomics dataset?
 - Preprocessed different single-cell RNA seq and spatial Transcriptomics datasets from Drosophila and Mice.
