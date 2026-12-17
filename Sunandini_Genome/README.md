@@ -22,4 +22,4 @@ Additionally, the study involved a haplotype-resolved genome assembly of Sunandi
 
 **Results:** Identified key variants linked to higher milk yield (taurine) and disease resistance (indicus); functionally characterized genes contributing to these traits and created interaction networks.
 
-#### Publication: https://www.biorxiv.org/content/10.64898/2026.02.05.704058v1 (preprint; accepted in iScience)
+#### Publication: https://www.sciencedirect.com/science/article/pii/S2589004226036862 (iScience, 2026)
