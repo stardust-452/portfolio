@@ -1,4 +1,4 @@
-## Comparative Genomic Study of differences between Indian Indicine vs European Taurine 
+## Comparative Genomic Study of differences between Indian Indicine and European Taurine 
 
 [![STRING](https://img.shields.io/badge/STRING-Protein%20Interaction%20Networks-2E86AB.svg)]()
 [![Cytoscape](https://img.shields.io/badge/Cytoscape-Network%20Analysis-F39C12.svg)]()
