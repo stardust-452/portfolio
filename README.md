@@ -1,6 +1,6 @@
 ## Hi, I'm Nupur Upadhyay
 
-| **Bioinformatics \| Genomics \| Machine Learning** |
+| **Bioinformatics \| Genomics \| AI/ML** |
 |:-------------------------------------------------------:|
 
 #### Table of Contents
