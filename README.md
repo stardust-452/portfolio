@@ -12,7 +12,7 @@
 ### About me <a name = "about"></a>
 I am a fifth-year BS-MS student at **IISER Thiruvananthapuram (IISER TVM), India,** currently completing my Master's thesis at **IGFL- ENS de Lyon, France**. My current work focuses on AI/ML and Computational Genomics, with particular focus on transcriptomics and machine learning for biological data analysis.
 
-This GitHub portfolio contains research and computational projects developed throughout my degree. The repositories document the analyses, workflows, code, and methods used in each project.
+This GitHub portfolio contains research and computational projects I worked on throughout my degree. The repositories document the analyses, code, and methods used in each project.
 
 ### Research Projects <a name = "projects"></a>
 #### 1. Sequencing-Based Analysis of Chemotherapy-Induced DNA Damage Response
